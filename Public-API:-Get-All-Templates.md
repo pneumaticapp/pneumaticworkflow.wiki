@@ -4,7 +4,7 @@ To retrieve all the templates you have access to in your account, use the follow
 ```
 GET https://api.pneumatic.app/templates
 ```
-The extra parameters you can pass in, include ordering(default is by date, alternatively, templates can be ordered by name), limit (how many templates you want to get back in one go) and offset (if you want to skip the first one or several templates that get returned)
+The extra parameters you can pass in, include ordering(default is by date, alternatively, templates can be ordered by name, put a minus before the sorting parameter (-date, -name) to sort the results in descending order), limit (how many templates you want to get back in one go) and offset (if you want to skip the first one or several templates that get returned)
 
 This is sample Python code that retrieves all the templates from your account:
 
