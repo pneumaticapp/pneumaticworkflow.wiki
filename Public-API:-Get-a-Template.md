@@ -2,9 +2,9 @@
 
 The following endpoint lets you retrieve a specific template.
 
-'''
+```
 GET https://api.pneumatic.app/templates/<ID>
-'''
+```
 
 You need to supply the template's id, which you can find in its url:
 
