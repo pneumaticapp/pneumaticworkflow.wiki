@@ -1,4 +1,4 @@
-##Creating a New Template
+## Creating a New Template
 
 The end point for creating a new template is:
 ```
