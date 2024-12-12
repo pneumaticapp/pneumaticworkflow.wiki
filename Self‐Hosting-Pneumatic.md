@@ -75,4 +75,3 @@ Once the containers are up and running go to http://localhost/ in your browser, 
 127.0.0.1 form-localhost
 ```
 
-
