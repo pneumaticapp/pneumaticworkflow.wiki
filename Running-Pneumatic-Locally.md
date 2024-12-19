@@ -50,7 +50,7 @@ Go into the folder/directory where you want to run Pneumatic from and run the co
 git clone https://github.com/pneumaticapp/pneumaticworkflow.git
 ```
 
-This will create a directory named pneumaticworkflow. Cd into it (``` cd pneumaticworkflow ```) and run:
+This will create a directory named pneumaticworkflow. Cd into it (``` cd pneumaticworkflow ```) , checkout into the installation branch (```git checkout installation```) and run:'
 
 ```
 docker compose up -d
