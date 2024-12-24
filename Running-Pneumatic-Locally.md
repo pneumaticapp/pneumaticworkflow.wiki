@@ -50,7 +50,7 @@ Go into the folder/directory where you want to run Pneumatic from and run the co
 git clone https://github.com/pneumaticapp/pneumaticworkflow.git
 ```
 
-This will create a directory named pneumaticworkflow. Cd into it (``` cd pneumaticworkflow ```) , checkout into the installation branch (```git checkout installation```) and run:'
+This will create a directory named pneumaticworkflow. Cd into it (``` cd pneumaticworkflow ```) and run:
 
 ```
 docker compose up -d
@@ -64,8 +64,8 @@ Once the containers are up and running go to http://localhost/ in your browser, 
 
 ### Known Issues
 
-- As of this writing, when you register a new account in Pneumatic, it flashes an error saying that the Payment API has been disabled for this project and refreshes the registration page, deleting all the credentials you've just entered. No worries: just click on Sign-in under the disabled Create Account button and you should be able to log into your new account.
-- Typos in the hosts file: this is something we ran into ourselves, essentially if you enter the host names in the hosts files incorrectly, the system won't be able to run properly, so check and double check what you've got in the hosts file, it absolutely must have the following lines:
+None as of this writing.
+Just remember to double check your hosts file
 
 ```
 127.0.0.1 localhost
