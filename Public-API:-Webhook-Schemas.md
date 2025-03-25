@@ -1,6 +1,6 @@
 ## Task Completed Schema
 
-```
+```python
 {
   "hook": {
     "id": 1,
@@ -109,7 +109,7 @@ The task returned event uses the same schema as the task completed event
 
 ## Workflow started schema
 
-```
+```python
 {
   "hook": {
     "id": 1,
