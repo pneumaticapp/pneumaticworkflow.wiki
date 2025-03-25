@@ -7,7 +7,7 @@ You can find it in the url of the task you're interested in, for example.
 
 Whatever the case may be, you just pass it in and get the lowdown on the task.
 Here's what it looks like in Python:
-```
+```python
 import requests
 import json
 
@@ -29,7 +29,7 @@ if r.ok:
   print(json.dumps(the_task, indent=4))
 ```
 The json you get in response looks something like this:
-```
+```python
 {
    "id": int,
    "name": str,
