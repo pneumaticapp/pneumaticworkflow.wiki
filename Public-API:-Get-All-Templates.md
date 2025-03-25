@@ -8,7 +8,7 @@ The extra parameters you can pass in, include ordering(default is by date, alter
 
 This is sample Python code that retrieves all the templates from your account:
 
-```
+```python
 import requests
 
 api_key = 'your_api_key'
@@ -19,7 +19,7 @@ headers = {
 r = requests.get('https://api.pneumatic.app/templates', headers=headers)
 ```
 This will return a json structured as follows:
-```
+```python
 {
   "count": 10,
   "next": "str",
@@ -62,7 +62,7 @@ This will return a json structured as follows:
 
 If you pass in the limit/offset parameters, the structure of the response is as follows:
 
-```
+```python
 {
   "count": 123,
   "next": "next page link", // If this is the last page then "next" is null
