@@ -42,7 +42,7 @@ Response options
 400 means there was a validation error 
 
 Python example:
-```
+```python
 import requests
 
 api_key = 'your_api_key'
@@ -56,7 +56,7 @@ r = requests.get(
 )
 ```
 The response looks like this:
-```
+```python
 {
   "count": int,
   "next": str, // nullable
