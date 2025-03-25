@@ -5,7 +5,7 @@ Pneumatic allows you to subscribe/unsubscribe to/from all events.
 To subscribe to all events at once, use the endpoint ```POST https://api.pneumatic.app/webhooks/subscribe```
 
 Python example:
-```
+```python
 import requests
 
 api_key = 'your_api_key'
@@ -24,7 +24,7 @@ if r.ok:
 ```
 
 To unsubscribe, no payload is needed:
-```
+```python
 import requests
 
 api_key = 'your_api_key'
