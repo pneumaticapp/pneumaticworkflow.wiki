@@ -12,7 +12,7 @@ You need to supply the template's id, which you can find in its url:
 <img width="500" alt="Screenshot 2024-12-05 at 1 35 09 PM" src="https://github.com/user-attachments/assets/981a84b0-7746-4cea-a725-8f43f6bace9f">
 
 This is what it looks like in python:
-```
+```python
 import requests
 
 api_key = 'your_api_key'
@@ -25,7 +25,7 @@ r = requests.get(f'https://api.pneumatic.app/templates/{template_id}', headers=h
 ```
 
 The request returns a json describing the retrieved template in excruciating detail:
-```
+```python
 {
   "id": "int",
   "name": "str",
