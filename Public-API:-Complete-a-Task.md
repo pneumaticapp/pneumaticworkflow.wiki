@@ -8,7 +8,7 @@ https://api.pneumatic.app/<workflow-id>/task-complete
 Only the currently active task in a workflow can be completed. To do so you need to pass in the task-id, the performer id, along with data for the output fields you want filled out before the task is completed.
 
 These are passed in as a json that looks like this:
-```
+```python
 {
   'task_id':task_id,
   'user_id':user_id,
@@ -27,7 +27,7 @@ Thus, to complete a task, you need to know:
 - the API names of the output fields you want to fill out, along with the selection ids of the checkbox and radio button fields you'll be filling out – you can look these up on the API tab in the integrations section of your template
 
 This is what it looks like in Python:
-```
+```python
 import requests
 
 api_key = 'your_api_key'
