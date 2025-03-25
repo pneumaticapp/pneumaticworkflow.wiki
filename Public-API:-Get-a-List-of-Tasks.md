@@ -9,7 +9,7 @@ The ```GET https://api.pneumatic.app/v3/tasks``` returns all the tasks assigned 
 |offset|no| the starting page
 
 Here's what it looks like in Python:
-```
+```python
 import requests
 import json
 
@@ -34,7 +34,7 @@ if r.ok:
   print(json.dumps(tasks, indent=4))
 ```
 The above code will essentially print a list of tasks:
-```
+```python
 [
     {
         "id": numeric task id,
