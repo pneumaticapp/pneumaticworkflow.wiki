@@ -20,7 +20,7 @@ The parameters that need to be passed in within the body of the request are as f
 
 Let's now see what's launching a new workflow might look like in Python:
 
-```
+```python
 mport json
 import requests
 
@@ -58,7 +58,7 @@ r = requests.post(
 
 In return you get the workflow id and a list of the ids of the first task performers:
 
-```
+```python
 {
   "workflow_id": 1,
   "first_task_performers":[int]
