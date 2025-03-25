@@ -14,7 +14,7 @@ To unsubscribe from a specific event use the endpoint ```POST https://api.pneuma
 Note, you don't need to supply a specific url you want unsubscribed. Seeing how in Pneumatic you can only have one url listening to a specific event, the unsubscribe command will just delete whatever url is in there.
 
 Python example:
-```
+```python
 import requests
 
 api_key = 'your_api_key'
