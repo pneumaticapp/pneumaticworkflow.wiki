@@ -26,7 +26,7 @@ The field's name in the GUI is deadline, but its internal api name is field-5938
 Another snag with this endpoint is that it will get you the field values of all the workflows based on the template whose id you passed it as long as they match up with the status parameter (by default you get the fields of all the running workflows).
 
 Anyways, here's some sample Python code:
-```
+```python
 import requests
 
 api_key = 'your_api_key'
@@ -48,7 +48,7 @@ r = requests.get(
 ```
 
 What you get in response is a json string structured as follows:
-```
+```python
 {
   "count": int,
   "next": str?, // link to the next page
