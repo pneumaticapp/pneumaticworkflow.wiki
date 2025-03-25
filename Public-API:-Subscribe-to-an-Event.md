@@ -14,7 +14,7 @@ The endpoint for subscribing to an event is ```POST https://api.pneumatic.app/we
 As you can see the event type(name) should be passed in as part of the endpoint url, while the url you want to subscribe to the event is passed in as part of the payload.
 
 Python example:
-```
+```python
 import requests
 
 api_key = 'your_api_key'
