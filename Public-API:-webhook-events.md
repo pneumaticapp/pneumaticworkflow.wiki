@@ -4,7 +4,7 @@ The ```GET https://api.pneumatic.app/webhooks/events``` endpoint lets you get ho
 
 Python example:
 
-```
+```python
 import requests
 
 api_key = 'your_api_key'
@@ -15,7 +15,7 @@ end_point = 'https://api.pneumatic.app/webhooks/events'
 r = requests.get(end_point, headers=headers)
 ```
 The response this endpoint returns a list of events with urls subscribed to each in your account(based off your API key):
-```
+```python
 [
   {
      "event": 'workflow_completed',
