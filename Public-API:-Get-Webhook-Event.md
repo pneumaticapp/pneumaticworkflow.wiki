@@ -9,7 +9,7 @@ The event types Pneumatic currently supports are as follows:
 |task_returned| the event gets triggered whenever a task is returned in your Pneumatic account|
 
 Python example:
-```
+```python
 import requests
 
 api_key = 'your_api_key'
@@ -25,7 +25,7 @@ r = requests.get(
 ```
 
 The endpoint returns a json with the urls subscribed to the event:
-```
+```python
 {
    "url": str | null
 }
