@@ -9,7 +9,7 @@ To create a new template via the API you essentially need to send Pneumatic the 
 
 In Python this exercise will look as follows:
 
-```
+```python
 import json
 import requests
 
