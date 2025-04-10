@@ -59,7 +59,7 @@ It can take a while for all the containers to get pulled and built but eventuall
 
 ### Open Pneumatic and register an account
 
-Once the containers are up and running go to http://localhost/ in your browser, register a free account and you're good to go.
+Once the containers are up and running go to http://pneumatic.local/ in your browser, register a free account and you're good to go.
 
 
 ### Known Issues
