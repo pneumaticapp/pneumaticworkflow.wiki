@@ -41,7 +41,7 @@ workflow_info = {
     "dropdown-field-3": "selection api_name",
     "checkbox-field-4":["selection api_name", ...],
     "radio-field-5": "selection api_name",
-    "date-field-6": "date in the DD/MM/YYYY format",
+    "date-field-6": "a timestamp as a float",
     "file-field-7": ["attachment ID", ...],
     "url-field-8": "https://grave.com/",
     "user-field-9": 1 // user id
@@ -56,11 +56,125 @@ r = requests.post(
 )
 ```
 
-In return you get the workflow id and a list of the ids of the first task performers:
+In return you get the full lowdown on the new workflow that's just been launched:
 
 ```python
 {
-  "workflow_id": 1,
-  "first_task_performers":[int]
+  "id": "int",
+  "name": "str",
+  "description": "str",
+  "is_active": "bool",
+  "is_public": "bool",
+  "public_url": "str | null",
+  "public_url": "str | null",
+  "public_success_url": "str | null",
+  "is_embedded": "?bool,     // default: false"
+  "embed_url": "str | null",
+  "finalizable": "bool",
+  "date_updated": "str", //" ISO 8601 format: YYYY-MM-DDThh:mm:ss[.SSS]"
+  "updated_by": "int",
+  "template_owners": ["int"],
+  "tasks_count": "int",
+  "performers_count": "int",
+  "kickoff": {
+    "id": "int",
+    "description": "str",
+    "fields": [
+      {
+        "id": "int",
+        "order": "int",
+        "name": "str",
+        "type": "str",
+        "is_required": "bool",
+        "description": "str",
+        "default": "str",
+        "api_name": "str",
+        "selections": [ // these are only passed in for radio button checkbox and dropdown fields
+          {
+            "id": "int",
+            "value": "str"
+          }
+        ]
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "int",
+      "number": "int",
+      "name": "str",
+      "description": "str",
+       "delay": "str",       // null if the formal is not aset as: '[DD] [[hh:]mm:]ss'
+      "require_completion_by_all": "bool",
+      "raw_due_date": {
+          "api_name": "str",
+          "duration": "str",
+          "duration_months": "int, default 0",
+          "rule": "str",
+          "source_id": "?str | null"
+      },
+      "raw_performers": [
+        {
+          "id": "int",
+          "type": "user|field|workflow_starter",
+          "source_id": "?str", // id the id of a user, group or the api name of the field or null
+          "label": "str"       // this is a read only parameter: the user name, group name or field name
+        },
+      ],
+      "checklists": ?[
+        {
+          "api_name": "str",
+          "selecions": [
+            {
+              "api_name": "str",
+              "value": "str"
+            }
+          ]
+        }
+      ]
+      "fields": ?[
+        {
+          "id": "int",
+            "order": "int",
+            "name": "str",
+            "type": "str",
+            "is_required": "bool",
+            "description": "str",
+          "default": "str",
+            "api_name": "str",
+            "selections": [ // these are only passed in for radio button checkbox and dropdown fields
+              {
+                "id": "int",
+                "value": "str"
+              }
+            ]
+        }
+      ],
+      "conditions": ?[
+        {
+          "id": "int",
+          "action": "str", // end_process, skip_task, start_task
+          "order": "int",
+          "api_name": "str",
+          "rules": [
+            {
+              "id": "int",
+              "api_name": "str",
+              "predicates": [
+                {
+                  "id": "int",
+                  "field_type": "str",
+                  "value": "Optional[str]",
+                  "api_name": "str",
+                  "field": "str", // the api_name of the field being used
+                  "operator": "str" // equals, not_equals,  exists, not_exists, contains, not_contains, more_than, less_than
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
 ```
