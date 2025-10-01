@@ -69,23 +69,6 @@ You can grab your own copy of Pneumatic by cloning this repository and self-host
 * Docker compose version 27.0 or above
   
 
-
-### Add the following lines to your hosts file 
-
-On Linux you can use the following command to edit your hosts file:
-
-``` 
-sudo nano /etc/hosts
-```
-
-```
-127.0.0.1 localhost
-
-127.0.0.1 api-localhost
-
-127.0.0.1 form-localhost
-```
-
 ### Clone the repository
 
 ```
