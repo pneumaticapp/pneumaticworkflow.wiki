@@ -67,6 +67,8 @@ You can grab your own copy of Pneumatic by cloning this repository and self-host
 * Git version 2.0 or above
 * Docker version 2.27 or above
 * Docker compose version 27.0 or above
+* At least 8GB of RAM
+* At least 50GB of disk space
   
 
 ### Clone the repository
@@ -74,6 +76,12 @@ You can grab your own copy of Pneumatic by cloning this repository and self-host
 ```
 git clone https://github.com/pneumaticapp/pneumaticworkflow.git
 ```
+### Configure Pneumatic for external access if necessary
+
+The copy found in the repo is configured to run on localhost.
+If you want to access it over the Internet, you need to modify the project.env and frontend.env configuration files by copy-and-replacing all references to localhost in them with the address of your server (IP address or its domain name).
+These files are to be found in the config directory within the project directory.
+Just open them in your favorite editor and run the copy and replace.
 
 ### Run Pneumatic
 
@@ -82,6 +90,7 @@ in order to run Pneumatic cd into the web-client folder inside the project's dir
 ```
 docker compose up -d
 ```
+This will launch it in detached mode, give it a couple minutes before navigating to the server's address (or localhost) because some of the containers take a minute or two to load.
 
 Alternatively, you can run the Pneumatic containers from Docker Desktop.
 
