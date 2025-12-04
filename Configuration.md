@@ -23,12 +23,6 @@ It is therefore important to perform this step before you start using the produc
 - rabbitmq/data
 - redis/data
 
-Start Pneumatic 
-
-```
-docker compose up -d
-```
-Go into the interface and create your first account.
 
 Add the following variables to the .env file in the project directory, making sure you generate sufficiently complex password for each one of them:
 
@@ -39,12 +33,12 @@ REDIS_PASSWORD=<new password 3>
 RABBITMQ_PASSWORD==<new password 4>
 ```
 
-Now, relaunch Pneumatic:
+Now, launch Pneumatic:
 
 ```
-docker compose down
 docker compose up -d
 ```
+Now you can open the GUI and create your first account.
 
 In production, you also want to enable SSL by following the steps in the next section:
 
@@ -77,10 +71,10 @@ NGINX_CONF_TEMPLATE=/nginx/ssl_templates/
 docker compose down
 docker compose up -d
 ```
-By default, Pneumatic's performance is optimized for a small team, so if you notices pages taking too long to load, follow the recommendations below:
+By default, Pneumatic's performance is optimized for a small team, so if you notice that pages are taking too long to load, follow the recommendations below:
 
 1. The default number of workers is 2, so you may want to increase that, however, you want to bear in mind that every worker takes up an average of 250MB of RAM and you want to have at least 1GB of free RAM at all times while Pneumatic is running. 
-A high load Pneumatic instance would benefit from having between 10 and 20 workers, which translates into 2.5 to 5GB of RAM.
+A high load Pneumatic instance would benefit from having between 10 and 20 workers, which translates into 2.5GB to 5GB of RAM.
 To increase the number of workers, add a WORKERS_COUNT variable in the .env file:
 ```
 WORKERS_COUNT=<new count>
@@ -90,7 +84,7 @@ Relaunch Pneumatic:
 docker compose down
 docker compose up -d
 ```
-Make sure your host machine has properly configured SWAP (a paging file) so it won't freeze once Pneumatic hits the RAM limit.
+Make sure your host machine has properly configured SWAP so it won't freeze once Pneumatic runs out of RAM.
 
 ## Setting up SSO
 ### Okta SSO
