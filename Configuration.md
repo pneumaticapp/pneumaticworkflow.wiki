@@ -64,6 +64,7 @@ FRONTEND_DOMAIN=<your-address>
 BACKEND_DOMAIN=<your-address>
 FORM_DOMAIN=form.<your-address>
 NGINX_CONF_TEMPLATE=/nginx/ssl_templates/
+WSS_URL=wss://your-address:8001
 ```
 6. Relaunch Pneumatic:
 
