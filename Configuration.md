@@ -30,7 +30,7 @@ Add the following variables to the .env file in the project directory, making su
 POSTGRES_PASSWORD=<new password 1>
 POSTGRES_REPLICA_PASSWORD=<new password 1>
 REDIS_PASSWORD=<new password 3>
-RABBITMQ_PASSWORD==<new password 4>
+RABBITMQ_PASSWORD=<new password 4>
 ```
 
 Now, launch Pneumatic:
