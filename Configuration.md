@@ -88,7 +88,6 @@ docker compose up -d
 Make sure your host machine has properly configured SWAP so it won't freeze once Pneumatic runs out of RAM.
 
 ## Setting up SSO
-### Okta SSO
 
 To use SSO, you need to add the following values to your .env file (as before, your-address means the domain name of your server):
 
@@ -107,21 +106,3 @@ docker compose down
 docker compose up -d
 ```
 
-### Auth0 SSO
-
-To use Auth0 SSO, you need to add the following values to your .env file (as before, your-address means the domain name of your server):
-
-```
-SSO_AUTH=yes
-SSO_PROVIDER=auth0
-AUTH0_DOMAIN=<your-domain>
-AUTH0_CLIENT_ID=<your-client-id>
-AUTH0_CLIENT_SECRET=<your-client-secret>
-AUTH0_REDIRECT_URI=https://<your-address>/oauth/auth0
-```
-
-Relaunch Pneumatic:
-```
-docker compose down
-docker compose up -d
-```
