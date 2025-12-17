@@ -49,6 +49,7 @@ The your-address below refers to the registered domain name of your server. To u
 1. Install certbot on your host machine [Instruction](https://certbot.eff.org/instructions)
 2. Generate certificates for two domains: your-address and form.your-address
 3. Copy the certificates to the following location in the project directory `pneumaticworkflow/nginx/keys`.
+
    The certificates are to be copied and renamed as follows:
 
 `/etc/letsencrypt/live/your-address/fullchain.pem` -> `pneumaticworkflow/nginx/keys/<your-address>.crt`
