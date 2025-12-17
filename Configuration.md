@@ -44,11 +44,11 @@ In production, you also want to enable SSL by following the steps in the next se
 
 ## Setting up SSL
 
-The <your-address> below refers to the registered domain name of your server. To use SSL, you need SSL certificates. The easiest way to generate them is by using certbot.
+The your-address below refers to the registered domain name of your server. To use SSL, you need SSL certificates. The easiest way to generate them is by using certbot.
 
 1. Install certbot on your host machine [Instruction](https://certbot.eff.org/instructions)
 2. Generate certificates for two domains: your-address and form.your-address
-3. Copy the certificates to the following location in the project directory `pneumaticworkflow/nginx/keys`
+3. Copy the certificates to the following location in the project directory `pneumaticworkflow/nginx/keys`.
    The certificates are to be copied and renamed as follows:
 
 `/etc/letsencrypt/live/your-address/fullchain.pem` -> `pneumaticworkflow/nginx/keys/<your-address>.crt`
