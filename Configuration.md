@@ -60,11 +60,11 @@ The your-address below refers to the registered domain name of your server. To u
 ```
 BACKEND_URL=https://<your-address>:8001
 FRONTEND_URL=https://<your-address>
-FORMS_URL=https://form/.<your-address>
+FORMS_URL=https://form.<your-address>
 FRONTEND_DOMAIN=<your-address>
 BACKEND_DOMAIN=<your-address>
 FORM_DOMAIN=form.<your-address>
-NGINX_CONF_TEMPLATE=/nginx/ssl_templates/
+NGINX_CONF_TEMPLATE=./nginx/ssl_templates/
 WSS_URL=wss://your-address:8001
 ```
 6. Relaunch Pneumatic:
